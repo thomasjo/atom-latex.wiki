@@ -56,7 +56,7 @@ All files generated during a build will be redirected here. Leave blank if you w
 Full application path to Skim (OS X).
 
 ## sumatraPath
-**Default**: `C:\\Program Files (x86)\\SumatraPDF\\SumatraPDF.exe`
+**Default**: `C:\Program Files (x86)\SumatraPDF\SumatraPDF.exe`
 
 Full application path to SumatraPDF (Windows).
 
@@ -71,11 +71,15 @@ Does not support synchronization functionality.
 
 The full path to your TeX distribution's bin directory. Supports $PATH substitution.
 
-If left blank the assumption is that your TeX distribution is installed in either
-`/usr/texbin`,
-`C:\texlive\2014\bin\win32`,
-`C:\Program Files\MiKTeX 2.9\miktex\bin\x64`,
-`C:\Program Files (x86)\MiKTeX 2.9\miktex\bin`,
+If left blank the assumption is that your TeX distribution's binaries are installed in either
+
+ * `/usr/texbin`,
+ * `/Library/TeX/texbin`,
+ * `%SystemDrive%\texlive\2015\bin\win32`,
+ * `%SystemDrive%\texlive\2014\bin\win32`,
+ * `%ProgramFiles%\MiKTeX 2.9\miktex\bin\x64`,
+ * `%ProgramFiles(x86)%\MiKTeX 2.9\miktex\bin`,
+
 depending on your operating system.
 
 ## useMasterFileSearch
