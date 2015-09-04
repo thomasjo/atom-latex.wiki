@@ -11,7 +11,7 @@ Set this to `true` to always open build results in Atom using the [pdf-view](htt
 Allows you to specify which tool to use to build your TeX files. Use the `texify` builder if you're using MiKTeX and don't have a valid Perl installation.
 
 ## cleanExtensions
-**Default**: `.aux, .bbl, .blg, .fdb_latexmk, .fls, .log, .out, .pdf, .synctex.gz`
+**Default**: `.aux, .bbl, .blg, .fdb_latexmk, .fls, .lof, .log, .lol, .lot, .nav .out, .pdf, .snm, .synctex.gz, .toc`
 
 The list of file extensions to use when the `latex:clean` command is invoked. Cleaning is based on appending the configured list of extensions to the associated root TeX file of the active editor.
 
