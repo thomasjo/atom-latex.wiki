@@ -1,5 +1,5 @@
 ---
-🚨 **NOTE**: Our support of MiKTeX's default builder, `texify`, is being deprecated in favor of `latexmk` 🚨 
+🚨 Our support of MiKTeX's default builder, `texify`, is being deprecated in favor of `latexmk` 🚨 
 
 ---
 To build LaTeX documents using `latexmk` with MiKTeX you will need to install both the `latexmk` MiKTeX package and a Perl interpreter. We recommend the following Perl distributions;
