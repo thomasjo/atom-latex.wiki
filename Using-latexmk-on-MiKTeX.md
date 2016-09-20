@@ -1,7 +1,7 @@
 The default MiKTeX builder of `texify` is being deprecated in atom-latex in favor of `latexmk`
 
 In order to use `latexmk` you will need to install both `latexmk` and a Perl interpreter. There are two primary Windows Perl implementations:
-* [Stawberry Perl](http://strawberryperl.com/)
+* [Strawberry Perl](http://strawberryperl.com/)
 * [ActiveState Perl](http://www.activestate.com/activeperl/downloads)
 
 First, download one of Perl implementations and run the setup program after download to install the interpreter. After Perl has been installed start the [MiKTeX Package Manager](http://docs.miktex.org/manual/pkgmgt.html) and search for `latexmk` and install the package. 
