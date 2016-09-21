@@ -1,4 +1,3 @@
----
 🚨 Support of MiKTeX's default builder, `texify`, is being deprecated in favor of `latexmk` 🚨 
 
 ---
