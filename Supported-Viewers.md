@@ -3,7 +3,7 @@ The table below lists the currently supported viewers including the features and
 | Viewer        | Formats    | Platforms | Background Open | SyncTeX Forward | SyncTeX Backward |
 |:--------------|:----------:|:---------:|:---------------:|:---------------:|:----------------:|
 | [Evince]      | PDF/PS/DVI | Linux     | :ok:            | :ok:            | :ok:             |
-| [Okular]      | PDF/PS/DVI | Linux     |                 | :ok:            | :ok:             |
+| [Okular]      | PDF/PS/DVI | Linux     | :ok:            | :ok:            | :ok:             |
 | [pdf-view]    | PDF        | Any       | :ok:            | :ok:            | :ok:             |
 | [Preview]     | PDF/PS     | MacOS     | :ok:            |                 |                  |
 | [Skim]        | PDF/PS/DVI | MacOS     | :ok:            | :ok:            | :ok:             |
