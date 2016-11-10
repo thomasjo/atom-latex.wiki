@@ -1,26 +1,40 @@
 # Supported options
 
-## alwaysOpenResultInAtom
-**Default**: `false`
-
-Set this to `true` to always open build results in Atom using the [pdf-view](https://atom.io/packages/pdf-view) package.
-
 ## buildOnSave
 **Default**: `false`
 
 Automatically run builds when files are saved.
 
-## cleanExtensions
-**Default**: `.aux, .bbl, .blg, .fdb_latexmk, .fls, .lof, .log, .lol, .lot, .nav .out, .pdf, .snm, .synctex.gz, .toc`
+## cleanPatterns
+**Default**: `**/*.aux, **/*.aux.bak, **/*.bbl, **/*.bcf, **/*.blg, **/*.dvi,
+**/*.fdb_latexmk, **/*.fls, **/*.idx, **/*.idx.bak, **/*.ilg, **/*.ind,
+**/*.lof, **/*.log, **/*.lol, **/*.lot, **/*.nav, **/*.out, **/*.pdf, **/*.ps,
+**/*.snm, **/*.synctex.gz, **/*.toc, /**/_minted-{jobname},
+/{output_dir}/sage-plots-for-{jobname}.tex, /missfont.log, /texput.log,
+/texput.aux`
 
-The list of file extensions to use when the `latex:clean` command is invoked.
-Cleaning is based on appending the configured list of extensions to the
-associated root TeX file of the active editor.
+The files and directories to remove during a LaTeX clean. Basic glob patterns
+are understood and named properties such as `{jobname}` are replaced with the
+current build properties. Patterns that start with `/` or `\\` are matched
+against any file in the same directory as the source file. All other patterns
+are matched against generated files in the output directory. For instance,
+`**/*.aux` will match any `aux` file in the generated file in the file name
+database in any subdirectory, whereas `*.aux` will match only those files with
+an `aux` extension in the output directory.
 
 ## customEngine
 **Default**: (blank)
 
 Custom LaTeX engine which overrides `engine`.
+
+## enableExtendedBuildMode
+**Default**: `true`
+
+Enable extended build mode using `latexmk` rules for custom files types.
+Currently includes support for Asymptote, the `glossaries` package, the `index`
+package, MetaPost, the `nomencl` package and SageTeX. Please note that these
+rules are loaded after all other `latexmkrc` files are loaded, and therefore may
+overwrite custom rules defined by the user.
 
 ## enableShellEscape
 **Default**: `false`
@@ -42,11 +56,6 @@ Enable SyncTeX forward/backward if supported by the current viewer.
 
 Specifies which typesetting engine to use during building. Currently only
 supported when using `latexmk`.
-
-## evincePath
-**Default**: `/usr/bin/evince`
-
-Full application path to Evince (Linux).
 
 ## loggingLevel
 **Default**: `warning` - **Supported**: `error`, `warning`, `info`.
@@ -71,16 +80,26 @@ of the file that was built.
 
 Full application path to Okular (Linux).
 
+## opener
+**Default**: `automatic` - **Supported**: `automatic`, `atril`, `evince`,
+`okular`, `pdf-view`, `preview`, `shell-open`, `skim`, `sumatra`, `xdg-open`,
+`x-reader`, `custom`
+
+Default opener to use for viewing PDF, PS or DVI files. `automatic` will result
+in `atom-latex` choosing the best opener based on capabilities such as SyncTeX
+support or ability to open the result in the background if that feature is
+enabled.
+
 ## openResultAfterBuild
 **Default**: `true`
 
-Controls whether to automatically open the resulting PDF after a successful
-build.
+Controls whether to automatically open the resulting PDF/PS/DVI after a
+successful build.
 
 ## openResultInBackground
 **Default**: `true`
 
-Specifies whether Atom should retain focus when opening the PDF file.
+Specifies whether Atom should retain focus when opening the PDF/PS/DVI file.
 
 ## outputDirectory
 **Default**: (blank)
@@ -140,4 +159,5 @@ while Windows the search paths are
 ## useMasterFileSearch
 **Default**: `true`
 
-Enables naive search for master/root file when building distributed documents. Does not affect Magic Comments functionality.
+Enables naive search for master/root file when building distributed documents.
+Does not affect Magic Comments functionality.
