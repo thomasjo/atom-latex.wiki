@@ -3,7 +3,7 @@ platforms available.
 
 | Viewer        | Formats    | Platforms | Background Open | SyncTeX |
 |:--------------|:----------:|:---------:|:---------------:|:-------:|
-| [Atril]       | PDF/PS/DVI | Linux     | :ok:            | :ok:    |
+| [Atril]       | PDF/PS/DVI | Linux     |                 | :ok:    |
 | [Evince]      | PDF/PS/DVI | Linux     | :ok:            | :ok:    |
 | [Okular]      | PDF/PS/DVI | Linux     | :ok:            | :ok:    |
 | [pdf-view]    | PDF        | Any       | :ok:            | :ok:    |
@@ -12,7 +12,7 @@ platforms available.
 | [Sumatra PDF] | PDF        | Windows   |                 | :ok:    |
 | Shell Open    | PDF/PS/DVI | Windows   |                 |         |
 | [xdg-open]    | PDF/PS/DVI | Linux     |                 |         |
-| [Xreader]     | PDF/PS/DVI | Linux     | :ok:            | :ok:    |
+| [Xreader]     | PDF/PS/DVI | Linux     |                 | :ok:    |
 
 <!--- refs --->
 [Atril]: http://mate-desktop.com/#atril
