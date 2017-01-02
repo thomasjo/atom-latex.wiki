@@ -130,6 +130,11 @@ Full application path to Skim (OS X).
 
 Full application path to SumatraPDF (Windows).
 
+## zathuraPath
+**Default**: `/usr/bin/zathura`
+
+Full application path to Zathura (Linux).
+
 ## viewerPath
 **Default**: (blank)
 
@@ -155,9 +160,3 @@ while Windows the search paths are
 3. `%SystemDrive%\texlive\2014\bin\win32`
 4. `%ProgramFiles%\MiKTeX 2.9\miktex\bin\x64`
 5. `%ProgramFiles(x86)%\MiKTeX 2.9\miktex\bin`
-
-## useMasterFileSearch
-**Default**: `true`
-
-Enables naive search for master/root file when building distributed documents.
-Does not affect Magic Comments functionality.
