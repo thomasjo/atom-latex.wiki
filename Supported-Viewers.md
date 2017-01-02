@@ -13,6 +13,7 @@ platforms available.
 | Shell Open    | PDF/PS/DVI | Windows   |                 |         |
 | [xdg-open]    | PDF/PS/DVI | Linux     |                 |         |
 | [Xreader]     | PDF/PS/DVI | Linux     |                 | :ok:    |
+| [Zathura]     | PDF/PS     | Linux     |                 | :ok:    |
 
 <!--- refs --->
 [Atril]: http://mate-desktop.com/#atril
@@ -24,3 +25,4 @@ platforms available.
 [Sumatra PDF]: http://www.sumatrapdfreader.org/free-pdf-reader.html
 [xdg-open]: https://linux.die.net/man/1/xdg-open
 [Xreader]: https://github.com/linuxmint/xreader
+[Zathura]: https://github.com/pwmt/zathura

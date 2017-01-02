@@ -83,7 +83,7 @@ Full application path to Okular (Linux).
 ## opener
 **Default**: `automatic` - **Supported**: `automatic`, `atril`, `evince`,
 `okular`, `pdf-view`, `preview`, `shell-open`, `skim`, `sumatra`, `xdg-open`,
-`x-reader`, `custom`
+`x-reader`, `zathura`, `custom`
 
 Default opener to use for viewing PDF, PS or DVI files. `automatic` will result
 in `atom-latex` choosing the best opener based on capabilities such as SyncTeX
