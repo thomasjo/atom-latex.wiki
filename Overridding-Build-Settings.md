@@ -84,7 +84,7 @@ jobNames:
 
 If TeX magic comments are left in `foo.tex` then they will be processed before
 the YAML file is read and processed. In other words, the YAML build settings
-will take precendence over the TeX magic comments.
+will take precedence over the TeX magic comments.
 
 <!--refs-->
 [YAML]: http://yaml.org/
