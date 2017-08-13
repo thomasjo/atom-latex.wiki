@@ -158,6 +158,5 @@ while Windows the search paths are
 1. `%SystemDrive%\texlive\2017\bin\win32`
 2. `%SystemDrive%\texlive\2016\bin\win32`
 3. `%SystemDrive%\texlive\2015\bin\win32`
-4. `%SystemDrive%\texlive\2014\bin\win32`
-5. `%ProgramFiles%\MiKTeX 2.9\miktex\bin\x64`
-6. `%ProgramFiles(x86)%\MiKTeX 2.9\miktex\bin`
+4. `%ProgramFiles%\MiKTeX 2.9\miktex\bin\x64`
+5. `%ProgramFiles(x86)%\MiKTeX 2.9\miktex\bin`
